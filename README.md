@@ -1,5 +1,6 @@
 # Arduino practice
-#### (All this practice are according to [New tutorials - Paul McWhorter]([https://arduino.cc](https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)))
+#### #### All this practice are according to [New tutorials - Paul McWhorter](https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
+
 
 ## 1. Control the light
 

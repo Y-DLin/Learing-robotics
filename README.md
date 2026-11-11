@@ -6,7 +6,7 @@
 ## 1. Control the light
 
 ### (1) control Built-in LED (2026/11/11)
-![LED閃爍](./LED閃爍.png)
+
 * **Overview:** Use Arduino's built-in LED (Pin 13) to blink every 1 second.
 * **What I learned:**
   1. `digitalWrite(pin, value)`: Turns a digital pin ON (`HIGH`) or OFF (`LOW`).

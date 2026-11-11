@@ -1,4 +1,5 @@
 # Arduino practice
+
 #### All this practice are according to [New tutorials - Paul McWhorter](https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)
 
 
@@ -6,9 +7,10 @@
 
 ### (1) control Built-in LED (2026/11/11)
 ![LED閃爍](./LED閃爍.png)
-**Overview:** Use Arduino's built-in LED (Pin 13) to blink every 1 second.
-* **What I learned:** 1.digitalWrite(pin, value): Turns a digital pin ON (HIGH) or OFF (LOW).
-* 2.delay(ms): Pauses the program for a set time in milliseconds (1000 ms = 1 second).
+* **Overview:** Use Arduino's built-in LED (Pin 13) to blink every 1 second.
+* **What I learned:**
+  1. `digitalWrite(pin, value)`: Turns a digital pin ON (`HIGH`) or OFF (`LOW`).
+  2. `delay(ms)`: Pauses the program for a set time in milliseconds (`1000 ms = 1 second`).
 * **Note:** Make sure to select the correct board and port before uploading.
 
 #### 程式碼

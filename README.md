@@ -1,11 +1,12 @@
 # Arduino practice
+#### (All this practice are according to [New tutorials - Paul McWhorter]([https://arduino.cc](https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP)))
 
 ## 1. Control the light
 
 ### (1) control Built-in LED
 
-#### 筆記說明
-這裡可以寫下你的學習心得、腳位說明或遇到的問題。例如：透過控制內建腳位 `LED_BUILTIN`（通常是 D13），讓板子上的 LED 燈每隔一秒閃爍一次。
+#### Note
+
 
 #### 程式碼
 ```cpp
